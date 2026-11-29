@@ -22,7 +22,7 @@ export const useCartStore = create<CartState>()(
     (set, get) => ({
       items: [],
       isOpen: false,
-      freeShippingThreshold: 40, // Besplatna dostava iznad 40 €
+      freeShippingThreshold: 60,
       shippingCost: 4.5,
 
       openCart: () => set({ isOpen: true }),
