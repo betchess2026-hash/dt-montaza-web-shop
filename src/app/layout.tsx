@@ -21,7 +21,7 @@ export default function RootLayout({
         <div
           className="fixed inset-0 pointer-events-none z-0 opacity-[0.04] bg-center bg-no-repeat"
           style={{
-            backgroundImage: "url('https://netlify.app')",
+            backgroundImage: "/LOGO.png",
             backgroundSize: '550px',
           }}
         />
