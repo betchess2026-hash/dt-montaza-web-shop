@@ -33,7 +33,6 @@ export default function Header({
 
   return (
     <header className="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-slate-200 shadow-sm">
-      {/* Gornja info traka po uzoru na ToyBox */}
       <div className="bg-[#0097B2] text-white text-xs sm:text-sm py-2 px-4">
         <div className="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-2">
           <div className="flex items-center gap-4">
@@ -44,7 +43,7 @@ export default function Header({
             <span className="hidden sm:inline">|</span>
             <span className="font-medium flex items-center gap-1">
               <Sparkles className="w-3.5 h-3.5" />
-              Besplatna dostava unutar Hrvatske za narudžbe preko 40 €
+              Besplatna dostava unutar Hrvatske za narudžbe preko 60 €
             </span>
           </div>
           <a
@@ -58,15 +57,13 @@ export default function Header({
         </div>
       </div>
 
-      {/* Glavni dio zaglavlja */}
       <div className="max-w-7xl mx-auto px-4 py-4 flex flex-col md:flex-row items-center justify-between gap-4">
-        {/* Logo i naziv */}
         <div
           onClick={() => onSelectCategory('Sve')}
           className="flex items-center gap-3 cursor-pointer"
         >
           <img
-            src="https://netlify.appLOGO.png"
+            src="/LOGO.png"
             alt="DT Montaža Logo"
             className="h-12 w-auto object-contain"
           />
@@ -80,7 +77,6 @@ export default function Header({
           </div>
         </div>
 
-        {/* Tražilica */}
         <div className="relative w-full md:w-96">
           <input
             type="text"
@@ -92,7 +88,6 @@ export default function Header({
           <Search className="w-4 h-4 text-slate-400 absolute right-3.5 top-3" />
         </div>
 
-        {/* Gumb košarice */}
         <button
           onClick={openCart}
           className="flex items-center gap-3 bg-slate-900 hover:bg-[#0097B2] text-white px-5 py-2.5 rounded-full transition-colors font-medium text-sm shadow-sm"
@@ -105,7 +100,6 @@ export default function Header({
         </button>
       </div>
 
-      {/* Navigacija kategorija */}
       <nav className="border-t border-slate-100 bg-slate-50/80">
         <div className="max-w-7xl mx-auto px-4 flex items-center gap-2 overflow-x-auto py-2.5 no-scrollbar">
           {CATEGORIES.map((category) => (
