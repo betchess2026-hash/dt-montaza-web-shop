@@ -74,7 +74,7 @@ export default function Footer() {
           <h4 className="font-bold text-slate-900 mb-3 uppercase text-xs tracking-wider">Poveznice</h4>
           <ul className="space-y-2 text-xs text-slate-600">
             <li>
-              <a href="https://netlify.app" target="_blank" rel="noopener noreferrer" className="hover:text-[#0097B2]">
+              <a href="https://dt-montaza.netlify.app" target="_blank" rel="noopener noreferrer" className="hover:text-[#0097B2]">
                 Usluge montaže namještaja (Glavna stranica)
               </a>
             </li>
