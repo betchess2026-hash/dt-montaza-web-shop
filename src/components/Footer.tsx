@@ -80,6 +80,17 @@ export default function Footer() {
             </li>
             <li><span>Uvjeti kupnje i dostave</span></li>
             <li><span>Zaštita privatnosti (GDPR)</span></li>
+            <li>
+              <a
+                href="/cjenik.xml"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-[#0097B2] hover:underline font-medium"
+              >
+                Strojno čitljiv cjenik (XML)
+              </a>
+            </li>
+
           </ul>
         </div>
       </div>
