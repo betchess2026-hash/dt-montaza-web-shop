@@ -52,7 +52,7 @@ export default function Footer() {
       <div className="max-w-7xl mx-auto px-4 py-10 grid grid-cols-1 md:grid-cols-3 gap-8 text-sm">
         <div>
           <img
-            src="https://netlify.app"
+            src="/LOGO.png"
             alt="DT Montaža Logo"
             className="h-12 w-auto mb-3"
           />
