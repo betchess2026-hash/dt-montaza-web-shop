@@ -12,7 +12,7 @@ export default function Footer() {
             </div>
             <div>
               <h3 className="font-bold text-slate-900 text-sm">Besplatna dostava</h3>
-              <p className="text-xs text-slate-500 mt-0.5">Za sve narudžbe iznad 40 € unutar Hrvatske</p>
+              <p className="text-xs text-slate-500 mt-0.5">Za sve narudžbe iznad 60 € unutar Hrvatske</p>
             </div>
           </div>
 
